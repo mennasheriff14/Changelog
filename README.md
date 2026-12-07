@@ -1,3 +1,3 @@
 Changelog Component
 
-Project URL: My project
+Project URL: https://roadmap.sh/projects/changelog-component
